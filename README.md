@@ -2,7 +2,7 @@
 
 Hands-on security operations projects built in a Microsoft Azure free-trial tenant and in a local VirtualBox lab. Each project has a **step-by-step guide with my own screenshots** and a **remediation** section, so you can see what I built and how I built it.
 
-**Tyrese de Klerk** · Cybersecurity graduate (Higher Certificate in Information Systems: Cybersecurity, Eduvos, 2025) · CompTIA A+, Network+, Security+ · Microsoft AZ-900, SC-200 · looking for entry-level SOC Analyst, Cybersecurity Analyst, IAM Analyst and IT Support roles (remote, South Africa)
+**Tyrese de Klerk** · Cybersecurity graduate (Higher Certificate in Information Systems: Cybersecurity, Eduvos, 2025) · CompTIA A+, Network+, Security+ · Microsoft AZ-900
 
 ---
 
